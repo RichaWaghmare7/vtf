@@ -1,0 +1,1730 @@
+[
+ {
+  "id": "reach-100001-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100001-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100002-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 12,
+  "doors_true": 12
+ },
+ {
+  "id": "reach-100002-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 12,
+  "doors_true": 12
+ },
+ {
+  "id": "reach-100003-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "reach-100003-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "reach-100004-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 10,
+  "doors_true": 10
+ },
+ {
+  "id": "reach-100004-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 10,
+  "doors_true": 10
+ },
+ {
+  "id": "reach-100005-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "reach-100005-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "reach-100006-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "reach-100006-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "reach-100007-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100007-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100008-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "reach-100008-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "nearest-100009-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "nearest-100009-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "nearest-100010-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "nearest-100010-twin",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "nearest-100011-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "nearest-100011-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "nearest-100012-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "nearest-100012-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "nearest-100013-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "nearest-100013-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "nearest-100014-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "nearest-100014-twin",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "nearest-100015-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "nearest-100015-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "nearest-100016-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 12,
+  "doors_true": 12
+ },
+ {
+  "id": "nearest-100016-twin",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 12,
+  "doors_true": 12
+ },
+ {
+  "id": "count-100026-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "count-100026-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "count-100054-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "count-100054-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "count-100059-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 17,
+  "doors_true": 17
+ },
+ {
+  "id": "count-100059-twin",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 17,
+  "doors_true": 17
+ },
+ {
+  "id": "count-100065-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "count-100065-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "count-100074-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 11,
+  "doors_true": 11
+ },
+ {
+  "id": "count-100074-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 11,
+  "doors_true": 11
+ },
+ {
+  "id": "count-100090-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "count-100090-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "count-100138-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "count-100138-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "count-100146-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "count-100146-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 13,
+  "doors_true": 13
+ },
+ {
+  "id": "accessible-100147-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100147-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100150-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 16,
+  "doors_true": 16
+ },
+ {
+  "id": "accessible-100150-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 16,
+  "doors_true": 16
+ },
+ {
+  "id": "accessible-100154-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "accessible-100154-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 15,
+  "doors_true": 15
+ },
+ {
+  "id": "accessible-100155-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100155-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100156-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "accessible-100156-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 14,
+  "doors_true": 14
+ },
+ {
+  "id": "accessible-100157-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "accessible-100157-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "accessible-100163-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 17,
+  "doors_true": 17
+ },
+ {
+  "id": "accessible-100163-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 17,
+  "doors_true": 17
+ },
+ {
+  "id": "accessible-100164-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "accessible-100164-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "reach-100165-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 23,
+  "doors_true": 23
+ },
+ {
+  "id": "reach-100165-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 23,
+  "doors_true": 23
+ },
+ {
+  "id": "reach-100166-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100166-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100167-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "reach-100167-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 18,
+  "doors_true": 18
+ },
+ {
+  "id": "reach-100168-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "reach-100168-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "reach-100169-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100169-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "reach-100170-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "reach-100170-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "reach-100171-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "reach-100171-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "reach-100172-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "reach-100172-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "nearest-100173-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "nearest-100173-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "nearest-100174-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "nearest-100174-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "nearest-100176-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "nearest-100176-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "nearest-100177-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "nearest-100177-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "nearest-100178-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 30,
+  "doors_true": 30
+ },
+ {
+  "id": "nearest-100178-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 30,
+  "doors_true": 30
+ },
+ {
+  "id": "nearest-100179-base",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "nearest-100179-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "nearest-100180-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "nearest-100180-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "nearest-100182-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "nearest-100182-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "count-100195-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "count-100195-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "count-100202-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100202-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100205-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100205-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100230-base",
+  "qtype": "count",
+  "expected": "6",
+  "got": "6",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "count-100230-twin",
+  "qtype": "count",
+  "expected": "5",
+  "got": "5",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "count-100238-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "count-100238-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "count-100244-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 27,
+  "doors_true": 27
+ },
+ {
+  "id": "count-100244-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 27,
+  "doors_true": 27
+ },
+ {
+  "id": "count-100245-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "count-100245-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "count-100246-base",
+  "qtype": "count",
+  "expected": "1",
+  "got": "1",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "count-100246-twin",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "accessible-100247-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100247-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100248-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100248-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "accessible-100249-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "accessible-100249-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 19,
+  "doors_true": 19
+ },
+ {
+  "id": "accessible-100251-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "accessible-100251-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "accessible-100253-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "accessible-100253-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 20,
+  "doors_true": 20
+ },
+ {
+  "id": "accessible-100254-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "accessible-100254-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "accessible-100255-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 23,
+  "doors_true": 23
+ },
+ {
+  "id": "accessible-100255-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 23,
+  "doors_true": 23
+ },
+ {
+  "id": "accessible-100257-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "accessible-100257-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "reach-100258-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100258-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100259-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "reach-100259-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "reach-100260-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "reach-100260-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "reach-100261-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100261-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 21,
+  "doors_true": 21
+ },
+ {
+  "id": "reach-100262-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "reach-100262-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "reach-100263-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "reach-100263-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "reach-100264-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "reach-100264-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "reach-100265-base",
+  "qtype": "reach",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 43,
+  "doors_true": 43
+ },
+ {
+  "id": "reach-100265-twin",
+  "qtype": "reach",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 43,
+  "doors_true": 43
+ },
+ {
+  "id": "nearest-100267-base",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "nearest-100267-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "nearest-100268-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "nearest-100268-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "nearest-100270-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 38,
+  "doors_true": 38
+ },
+ {
+  "id": "nearest-100270-twin",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 38,
+  "doors_true": 38
+ },
+ {
+  "id": "nearest-100271-base",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "nearest-100271-twin",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "nearest-100272-base",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "nearest-100272-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "nearest-100273-base",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "nearest-100273-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "nearest-100274-base",
+  "qtype": "nearest",
+  "expected": "Exit B",
+  "got": "Exit B",
+  "ok": true,
+  "doors_seen": 31,
+  "doors_true": 31
+ },
+ {
+  "id": "nearest-100274-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 31,
+  "doors_true": 31
+ },
+ {
+  "id": "nearest-100275-base",
+  "qtype": "nearest",
+  "expected": "Exit C",
+  "got": "Exit C",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "nearest-100275-twin",
+  "qtype": "nearest",
+  "expected": "Exit A",
+  "got": "Exit A",
+  "ok": true,
+  "doors_seen": 28,
+  "doors_true": 28
+ },
+ {
+  "id": "count-100292-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 47,
+  "doors_true": 47
+ },
+ {
+  "id": "count-100292-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 47,
+  "doors_true": 47
+ },
+ {
+  "id": "count-100293-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 34,
+  "doors_true": 34
+ },
+ {
+  "id": "count-100293-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 34,
+  "doors_true": 34
+ },
+ {
+  "id": "count-100295-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "count-100295-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 24,
+  "doors_true": 24
+ },
+ {
+  "id": "count-100299-base",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "count-100299-twin",
+  "qtype": "count",
+  "expected": "5",
+  "got": "5",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "count-100320-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100320-twin",
+  "qtype": "count",
+  "expected": "5",
+  "got": "5",
+  "ok": true,
+  "doors_seen": 26,
+  "doors_true": 26
+ },
+ {
+  "id": "count-100328-base",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 42,
+  "doors_true": 42
+ },
+ {
+  "id": "count-100328-twin",
+  "qtype": "count",
+  "expected": "4",
+  "got": "4",
+  "ok": true,
+  "doors_seen": 42,
+  "doors_true": 42
+ },
+ {
+  "id": "count-100332-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "count-100332-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "count-100335-base",
+  "qtype": "count",
+  "expected": "2",
+  "got": "2",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "count-100335-twin",
+  "qtype": "count",
+  "expected": "3",
+  "got": "3",
+  "ok": true,
+  "doors_seen": 22,
+  "doors_true": 22
+ },
+ {
+  "id": "accessible-100336-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "accessible-100336-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 25,
+  "doors_true": 25
+ },
+ {
+  "id": "accessible-100337-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 30,
+  "doors_true": 30
+ },
+ {
+  "id": "accessible-100337-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 30,
+  "doors_true": 30
+ },
+ {
+  "id": "accessible-100338-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 35,
+  "doors_true": 35
+ },
+ {
+  "id": "accessible-100338-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 35,
+  "doors_true": 35
+ },
+ {
+  "id": "accessible-100339-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "accessible-100339-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 33,
+  "doors_true": 33
+ },
+ {
+  "id": "accessible-100341-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "accessible-100341-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 36,
+  "doors_true": 36
+ },
+ {
+  "id": "accessible-100343-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "accessible-100343-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 32,
+  "doors_true": 32
+ },
+ {
+  "id": "accessible-100344-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "accessible-100344-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 29,
+  "doors_true": 29
+ },
+ {
+  "id": "accessible-100346-base",
+  "qtype": "accessible",
+  "expected": "yes",
+  "got": "yes",
+  "ok": true,
+  "doors_seen": 27,
+  "doors_true": 27
+ },
+ {
+  "id": "accessible-100346-twin",
+  "qtype": "accessible",
+  "expected": "no",
+  "got": "no",
+  "ok": true,
+  "doors_seen": 27,
+  "doors_true": 27
+ }
+]

@@ -1,0 +1,145 @@
+{
+ "pairs": 96,
+ "blind_guessers": {
+  "reach": {
+   "best_constant_guess": "yes",
+   "task_accuracy": 0.5,
+   "pair_score": 0.0,
+   "twins_share_question_text": true,
+   "answer_spread": {
+    "no": 24,
+    "yes": 24
+   }
+  },
+  "nearest": {
+   "best_constant_guess": "Exit B",
+   "task_accuracy": 0.375,
+   "pair_score": 0.0,
+   "twins_share_question_text": true,
+   "answer_spread": {
+    "Exit A": 17,
+    "Exit B": 18,
+    "Exit C": 13
+   }
+  },
+  "count": {
+   "best_constant_guess": "3",
+   "task_accuracy": 0.375,
+   "pair_score": 0.0,
+   "twins_share_question_text": true,
+   "answer_spread": {
+    "1": 2,
+    "2": 15,
+    "3": 18,
+    "4": 8,
+    "5": 4,
+    "6": 1
+   }
+  },
+  "accessible": {
+   "best_constant_guess": "yes",
+   "task_accuracy": 0.5,
+   "pair_score": 0.0,
+   "twins_share_question_text": true,
+   "answer_spread": {
+    "no": 24,
+    "yes": 24
+   }
+  }
+ },
+ "shortcut_audit": {
+  "reach": {
+   "prior": 0.5,
+   "best_feature": "start_open_doors",
+   "best_accuracy": 0.6666666666666666,
+   "edge_over_prior": 0.16666666666666663,
+   "flag": true
+  },
+  "nearest": {
+   "prior": 0.375,
+   "best_feature": "blocked",
+   "best_accuracy": 0.4375,
+   "edge_over_prior": 0.0625,
+   "flag": false
+  },
+  "count": {
+   "prior": 0.375,
+   "best_feature": "start_open_doors",
+   "best_accuracy": 0.4166666666666667,
+   "edge_over_prior": 0.041666666666666685,
+   "flag": false
+  },
+  "accessible": {
+   "prior": 0.5,
+   "best_feature": "rooms",
+   "best_accuracy": 0.5,
+   "edge_over_prior": 0.0,
+   "flag": false
+  }
+ },
+ "localization": {
+  "pairs": 96,
+  "difference_stays_near_edit": 1.0,
+  "identical_once_evidence_hidden": 1.0,
+  "median_changed_pixels_pct": 0.11265437440810144,
+  "max_changed_pixels_pct": 0.611899850667698
+ },
+ "occlusion": {
+  "reach": {
+   "full image": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   },
+   "evidence hidden": {
+    "task_accuracy": 0.5,
+    "pair_score": 0.0
+   },
+   "irrelevant area hidden": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   }
+  },
+  "nearest": {
+   "full image": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   },
+   "evidence hidden": {
+    "task_accuracy": 0.3125,
+    "pair_score": 0.0
+   },
+   "irrelevant area hidden": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   }
+  },
+  "count": {
+   "full image": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   },
+   "evidence hidden": {
+    "task_accuracy": 0.10416666666666667,
+    "pair_score": 0.0
+   },
+   "irrelevant area hidden": {
+    "task_accuracy": 0.9791666666666666,
+    "pair_score": 0.9583333333333334
+   }
+  },
+  "accessible": {
+   "full image": {
+    "task_accuracy": 1.0,
+    "pair_score": 1.0
+   },
+   "evidence hidden": {
+    "task_accuracy": 0.5,
+    "pair_score": 0.0
+   },
+   "irrelevant area hidden": {
+    "task_accuracy": 0.9791666666666666,
+    "pair_score": 0.9583333333333334
+   }
+  }
+ }
+}

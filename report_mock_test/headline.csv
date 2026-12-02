@@ -1,0 +1,2 @@
+model,condition,tasks,task_acc,task_lo,task_hi,pairs,pair_acc,pair_lo,pair_hi,abstain
+mock:ideal (brief),image,4,1.0,0.5100999795960008,1.0,2,1.0,0.34237195288961925,1.0,0.0

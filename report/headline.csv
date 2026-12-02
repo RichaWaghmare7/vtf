@@ -1,0 +1,4 @@
+model,condition,tasks,task_acc,task_lo,task_hi,pairs,pair_acc,pair_lo,pair_hi,abstain
+mock:ideal,image,160,1.0,0.9765529633499672,1.0,80,1.0,0.954180263735425,1.0,0.0
+mock:ideal,occluded,80,0.0,0.0,0.0458197362645751,40,0.0,0.0,0.08762453925039232,1.0
+mock:ideal,blind,80,0.0,0.0,0.0458197362645751,40,0.0,0.0,0.08762453925039232,1.0

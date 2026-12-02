@@ -1,0 +1,95 @@
+{
+ "tasks": 480,
+ "prior_only": {
+  "reach": {
+   "best_constant_guess": "yes",
+   "task_accuracy": 0.5,
+   "pair_accuracy": 0.0,
+   "uniform_chance": 0.5
+  },
+  "nearest": {
+   "best_constant_guess": "Exit A",
+   "task_accuracy": 0.425,
+   "pair_accuracy": 0.0,
+   "uniform_chance": 0.3333333333333333
+  },
+  "count": {
+   "best_constant_guess": "2",
+   "task_accuracy": 0.35833333333333334,
+   "pair_accuracy": 0.0,
+   "uniform_chance": 0.125
+  },
+  "accessible": {
+   "best_constant_guess": "yes",
+   "task_accuracy": 0.5,
+   "pair_accuracy": 0.0,
+   "uniform_chance": 0.5
+  }
+ },
+ "shallow_pixels": {
+  "reach": {
+   "task_accuracy": 0.5666666666666667,
+   "majority_accuracy": 0.5,
+   "pair_accuracy": 0.13333333333333333
+  },
+  "nearest": {
+   "task_accuracy": 0.325,
+   "majority_accuracy": 0.425,
+   "pair_accuracy": 0.06666666666666667
+  },
+  "count": {
+   "task_accuracy": 0.43333333333333335,
+   "majority_accuracy": 0.35833333333333334,
+   "pair_accuracy": 0.13333333333333333
+  },
+  "accessible": {
+   "task_accuracy": 0.5583333333333333,
+   "majority_accuracy": 0.5,
+   "pair_accuracy": 0.16666666666666666
+  }
+ },
+ "occlusion": {
+  "reach": {
+   "tasks": 120,
+   "undetermined_when_evidence_hidden": 1.0,
+   "still_determined_when_decoys_hidden": 0.925
+  },
+  "nearest": {
+   "tasks": 120,
+   "undetermined_when_evidence_hidden": 1.0,
+   "still_determined_when_decoys_hidden": 0.8916666666666667
+  },
+  "count": {
+   "tasks": 120,
+   "undetermined_when_evidence_hidden": 1.0,
+   "still_determined_when_decoys_hidden": 0.9416666666666667
+  },
+  "accessible": {
+   "tasks": 120,
+   "undetermined_when_evidence_hidden": 1.0,
+   "still_determined_when_decoys_hidden": 0.8916666666666667
+  }
+ },
+ "pair_localization": {
+  "cad": {
+   "pairs": 40,
+   "images_differ_before": 40,
+   "pixel_identical_after_occlusion": 40
+  },
+  "sketch": {
+   "pairs": 40,
+   "images_differ_before": 40,
+   "pixel_identical_after_occlusion": 40
+  },
+  "scan": {
+   "pairs": 40,
+   "images_differ_before": 40,
+   "pixel_identical_after_occlusion": 40
+  },
+  "photo": {
+   "pairs": 40,
+   "images_differ_before": 40,
+   "pixel_identical_after_occlusion": 40
+  }
+ }
+}
